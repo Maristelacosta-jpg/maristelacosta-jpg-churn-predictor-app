@@ -131,4 +131,4 @@ df_filtrado["Prob_Churn"] = modelo.predict_proba(df_filtrado.drop(columns=["ID_C
 df_filtrado["Risco"] = pd.cut(df_filtrado["Prob_Churn"], bins=[-0.01, 0.35, 0.65, 1.0], labels=["Baixo", "Médio", "Alto"])
 
 # 4. Cabeçalho e KPIs
-st.title("📉 Dashboard de Análise Preditiva de
+st.title("📉 Dashboard de Análise Preditiva de Churn")
